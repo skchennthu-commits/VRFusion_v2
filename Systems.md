@@ -1,1 +1,1 @@
-VRFusion 支持windows 10
+VRFusion 支持windows 10、ventura 13.2
